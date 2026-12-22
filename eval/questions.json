@@ -1,0 +1,20 @@
+[
+  {"question": "How do I reset my password?", "source": "password.txt"},
+  {"question": "VPN is not working", "source": "vpn.txt"},
+  {"question": "My account is locked", "source": "account_lockout.txt"},
+  {"question": "I got a new phone and MFA stopped", "source": "mfa.txt"},
+  {"question": "The printer is stuck", "source": "printer.txt"},
+  {"question": "Outlook is not showing new email", "source": "outlook.txt"},
+  {"question": "How do I connect to the office wifi?", "source": "wifi.txt"},
+  {"question": "Can I install new software?", "source": "software_install.txt"},
+  {"question": "I forgot my login credentials", "source": "password.txt"},
+  {"question": "Remote access tunnel keeps dropping", "source": "vpn.txt"},
+  {"question": "Too many failed logins and now I am blocked", "source": "account_lockout.txt"},
+  {"question": "My inbox is frozen since yesterday", "source": "outlook.txt"},
+  {"question": "Paper copies are not coming out", "source": "printer.txt"},
+  {"question": "I need Photoshop on my computer", "source": "software_install.txt"},
+  {"question": "What is the cafeteria menu today?", "source": null},
+  {"question": "How many vacation days do I have?", "source": null},
+  {"question": "Who won the football match?", "source": null},
+  {"question": "Where can I park my car at work?", "source": null}
+]
