@@ -1,0 +1,3 @@
+Install approved applications from the company software portal.
+
+Software that is not listed needs a request with a business reason and manager approval.

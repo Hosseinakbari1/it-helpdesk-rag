@@ -1,0 +1,3 @@
+If a document will not print, check that the printer is online and has paper.
+
+Cancel stuck jobs in the print queue, then remove the printer and add it again.

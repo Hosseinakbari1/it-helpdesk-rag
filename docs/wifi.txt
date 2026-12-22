@@ -1,0 +1,3 @@
+To join the office Wi-Fi, select the staff wireless network and sign in with your work account.
+
+If the laptop will not connect, forget the network and join it again.

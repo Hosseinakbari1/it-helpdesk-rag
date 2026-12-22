@@ -1,0 +1,3 @@
+If you replaced or lost your phone, your authenticator app must be registered again.
+
+Contact the helpdesk to clear the old MFA registration. After identity verification, sign in and scan the new QR code with the authenticator app.

@@ -1,0 +1,1 @@
+If VPN fails, check your internet, then restart the VPN client.

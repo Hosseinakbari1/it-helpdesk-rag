@@ -1,0 +1,3 @@
+If Outlook does not sync new email, check that Work Offline is turned off.
+
+If messages are still missing, open Outlook on the web. When mail appears there, restart Outlook or recreate the mail profile.
